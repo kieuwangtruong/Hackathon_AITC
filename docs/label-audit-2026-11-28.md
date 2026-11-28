@@ -2,6 +2,20 @@
 
 Kiểm tra snapshot `b924659` trên `origin/main`, gồm cả hai bộ đã được merge. **150 ảnh / 150 tệp nhãn / 1.774 instance vượt kiểm tra định dạng YOLO-seg dùng cho YOLO26n-seg. Chưa đủ căn cứ xác nhận toàn bộ nhãn đạt guideline hoặc sẵn sàng nộp.** Lượt này không sửa polygon hay tự nâng trạng thái QA.
 
+## Cập nhật lượt 07:43 ngày 28/11
+
+`main` và các tệp nhãn không thay đổi. PR #14 vẫn mở. Đã chạy lại verifier Ultralytics 8.4.214 và kiểm tra notebook trên 150 ảnh gốc: đủ 1.774 segment, không lỗi. Các vấn đề QA bên dưới vẫn còn; không có bằng chứng mới để nâng trạng thái duyệt.
+
+Nhánh huấn luyện `claude/project-thread-0ms80x` có cập nhật tới commit `6c312db8f70f0fe04e67880f2fac714e5e6cf5e6` (chưa merge vào main). Đã kiểm tra mã build và split của nhánh này, **chưa kiểm tra được dữ liệu COCO thực xuất hoặc checkpoint** vì chúng không có trong project local.
+
+- `docs/datasets_log.md` của nhánh ghi **điểm public vòng 1 = 39,44**. Đây là số liệu được ghi trong repo, chưa đối chiếu với bảng điểm hoặc artifact của lần nộp. Chưa tìm thấy `best.pt`, `model.onnx`, `run_report.json` để tự chấm lại; không gán điểm này cho v4/v5/v6.
+- `configs/val_v1.txt` gồm **33 ảnh hợp lệ**, không tên trùng, để lại **117 ảnh train**. Không nhóm nào trong metadata hiện có xuất hiện ở cả train và val. Tuy nhiên, val có **0 Bicycle, 0 Cyclist**, trong khi train có lần lượt 4 và 1. Không dùng điểm val VN này để kết luận chất lượng hai lớp đó. Cần mẫu độc lập để đánh giá; không chuyển bản sao của ảnh train sang val.
+- `tools/build_round.py` đổi ảnh VN thành **640×360**, giữ tọa độ chuẩn hóa. Tọa độ vẫn đúng theo phép co ảnh nhưng diện tích và ngưỡng đối tượng thay đổi: tính bằng công thức `area_at_imgsz` của notebook, **23 polygon xuống dưới 64 px** (13 train, 10 val); **67 polygon có cạnh ngắn <7,99 px** sau resize. Các con số này là kiểm tra trên phép biến đổi được khai báo trong mã, chưa phải chứng nhận zip đầu ra. Xem từng ảnh/dòng trong [round_audit_0743.json](label-audit-2026-11-28/round_audit_0743.json). Chạy QA lại trên ảnh sau resize và chấm các checkpoint so sánh trên cùng phiên bản dữ liệu; không so trực tiếp điểm val từ hai kích thước như thể ground truth không đổi.
+- **Nhãn Sign tự động có thể đi vào COCO val:** `build_round.py` gọi `add_signs.py` trên toàn bộ COCO trước khi chọn val. Nhãn từ model trước chưa được duyệt độc lập không nên được coi là ground truth tin cậy để chọn `best.pt` hoặc báo cáo AP Sign. Cần giữ validation được duyệt riêng; nếu cần bổ sung biển báo còn thiếu, phải duyệt trước khi đóng băng val. Không chỉ bỏ bước thêm nhãn mà để biển báo nhìn thấy trở thành nhãn âm.
+- **Chuyển đổi COCO chưa đủ để kết luận đúng guideline:** `convert.py` chọn người ngồi trên xe bằng giao bbox, ưu tiên mask nhỏ hơn khi chồng nhau, và có fallback bỏ các mảnh nhỏ/chỉ giữ contour lớn nhất hoặc dùng convex hull. Các thao tác này có thể ghép nhầm người dắt xe, làm mất phần nhìn thấy hoặc phủ vùng bị che. Cần overlay QA đầu ra, nhất là Motorcyclist/Cyclist và các instance có fallback. Kiểm tra polygon hợp lệ chỉ xác nhận hình học, không xác nhận đúng instance/biên.
+
+Chưa sửa nhãn gốc hoặc cấu hình chạy của nhánh huấn luyện. Đã push bổ sung kết quả kiểm tra vào PR #14 để review trước khi dùng dữ liệu cho bản nộp cuối.
+
 ## Tiến độ và phân bố lớp
 
 | Bộ | Ảnh | Instance | Trạng thái ghi trong dữ liệu |
