@@ -1,0 +1,762 @@
+{
+  "branch_commit": "6c312db8f70f0fe04e67880f2fac714e5e6cf5e6",
+  "main_commit": "b9246595b715b626d3a54fca476aec942b411d30",
+  "validation_images": 33,
+  "training_images": 117,
+  "unknown_validation_names": [],
+  "duplicate_validation_names": 0,
+  "split_groups": {},
+  "instances": {
+    "train": {
+      "Car": 213,
+      "Bus": 25,
+      "Truck": 28,
+      "Other vehicle": 27,
+      "Motorcycle": 22,
+      "Motorcyclist": 614,
+      "Bicycle": 4,
+      "Cyclist": 1,
+      "Pedestrian": 47,
+      "Sign": 363,
+      "Traffic light": 73
+    },
+    "val": {
+      "Car": 48,
+      "Bus": 8,
+      "Truck": 8,
+      "Other vehicle": 9,
+      "Motorcycle": 15,
+      "Motorcyclist": 132,
+      "Bicycle": 0,
+      "Cyclist": 0,
+      "Pedestrian": 14,
+      "Sign": 111,
+      "Traffic light": 12
+    }
+  },
+  "tiny_after_resize": [
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0497_jpg.rf.669e6100bb527bb60f318ac0657f598d.txt",
+      "line": 4,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 61.8683,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0857_jpg.rf.2c30c679969ead301ec938b6ef392eb9.txt",
+      "line": 7,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.8127,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0859_jpg.rf.fbc2ac77b18106cd1b2e957267052880.txt",
+      "line": 3,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.9066,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1196_jpg.rf.e6cc4cc6394431910647ec0cc738d867.txt",
+      "line": 6,
+      "class": "Motorcyclist",
+      "split": "val",
+      "area_640x360": 49.7831,
+      "short_side_640x360": 7.3127
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1196_jpg.rf.e6cc4cc6394431910647ec0cc738d867.txt",
+      "line": 7,
+      "class": "Motorcyclist",
+      "split": "val",
+      "area_640x360": 40.7784,
+      "short_side_640x360": 8.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/3104_jpg.rf.ee0f5babc18aa98ef0a4782a3ed26a9e.txt",
+      "line": 8,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 59.3448,
+      "short_side_640x360": 4.5
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0356_jpg.rf.9fc8c329fce2ebe67df931b02b6ceb94.txt",
+      "line": 7,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 45.004,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2697_jpg.rf.2c57dc3ed7dd9da4539dbee8fd274ec3.txt",
+      "line": 9,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 57.3755,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/1164_jpg.rf.b23435ec3c518d1a0235337f20506911.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 61.5905,
+      "short_side_640x360": 9.5623
+    },
+    {
+      "label": "datasets/pov_med/labels/1164_jpg.rf.b23435ec3c518d1a0235337f20506911.txt",
+      "line": 13,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 52.0327,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/1178_jpg.rf.1663cd0d5c2c2d93c97fff6987cf3ce0.txt",
+      "line": 8,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 40.7816,
+      "short_side_640x360": 8.4377
+    },
+    {
+      "label": "datasets/pov_med/labels/1391_jpg.rf.6a1644962a3f8ae16ddc82d1f1bc78ab.txt",
+      "line": 8,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 50.6257,
+      "short_side_640x360": 8.9997
+    },
+    {
+      "label": "datasets/pov_med/labels/1770_jpg.rf.64ffa40647e136f6e38477fee386dd53.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 50.6232,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/1925_jpg.rf.3a09db1e67d13e9ce16c54214aa89323.txt",
+      "line": 3,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 42.7522,
+      "short_side_640x360": 9.0
+    },
+    {
+      "label": "datasets/pov_med/labels/2090_jpg.rf.709a9a2041769067cce01374febc37d0.txt",
+      "line": 18,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 61.8687,
+      "short_side_640x360": 7.9994
+    },
+    {
+      "label": "datasets/pov_med/labels/2118_jpg.rf.9fdd5674723c968ae409e45640448017.txt",
+      "line": 14,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 51.7541,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/2260_jpg.rf.388ba901ccf0754594ac5dd49551bba0.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 49.5014,
+      "short_side_640x360": 8.0
+    },
+    {
+      "label": "datasets/pov_med/labels/2373_jpg.rf.383a168fe09c79140a7ba2af38fee5dc.txt",
+      "line": 17,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 58.4978,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 12,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.6268,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 13,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.6268,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 14,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.2486,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 15,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.2486,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/2638_jpg.rf.23f628483c781e6226a8a3f6d76a1307.txt",
+      "line": 16,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 59.625,
+      "short_side_640x360": 7.875
+    }
+  ],
+  "below_short_side_after_resize": [
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0132_jpg.rf.3490aef938081afa85c8a953c9899a60.txt",
+      "line": 6,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 104.6214,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0293_jpg.rf.74cfe2c3072f8d654e6b7bce0803fbe7.txt",
+      "line": 7,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 174.6645,
+      "short_side_640x360": 7.3127
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0464_jpg.rf.9cf5b38c9cedc037eb57d710292c1cab.txt",
+      "line": 4,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 103.7767,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0492_jpg.rf.fdbc002d41257a12b19fe1a168e8e4bb.txt",
+      "line": 3,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 117.5677,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0497_jpg.rf.669e6100bb527bb60f318ac0657f598d.txt",
+      "line": 4,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 61.8683,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0515_jpg.rf.c3fa706c5b340d2706244059bbc57502.txt",
+      "line": 2,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 137.5372,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0515_jpg.rf.c3fa706c5b340d2706244059bbc57502.txt",
+      "line": 4,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 118.9644,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0607_jpg.rf.9c195ad06db0c581ee62dc3558438fc8.txt",
+      "line": 4,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 75.66,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0607_jpg.rf.9c195ad06db0c581ee62dc3558438fc8.txt",
+      "line": 7,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 122.3544,
+      "short_side_640x360": 5.0627
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0626_jpg.rf.79994f752c47c101dc9dbe3852ada3ca.txt",
+      "line": 7,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 103.2227,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0857_jpg.rf.2c30c679969ead301ec938b6ef392eb9.txt",
+      "line": 7,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.8127,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/0859_jpg.rf.fbc2ac77b18106cd1b2e957267052880.txt",
+      "line": 3,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.9066,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1145_jpg.rf.01283b448d4f9dd886684952ff8118f6.txt",
+      "line": 13,
+      "class": "Car",
+      "split": "val",
+      "area_640x360": 70.3125,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1148_jpg.rf.06b0879a9587abd8730b6c1d49aac6be.txt",
+      "line": 12,
+      "class": "Car",
+      "split": "val",
+      "area_640x360": 69.1871,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1196_jpg.rf.e6cc4cc6394431910647ec0cc738d867.txt",
+      "line": 3,
+      "class": "Motorcyclist",
+      "split": "val",
+      "area_640x360": 66.94,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1196_jpg.rf.e6cc4cc6394431910647ec0cc738d867.txt",
+      "line": 6,
+      "class": "Motorcyclist",
+      "split": "val",
+      "area_640x360": 49.7831,
+      "short_side_640x360": 7.3127
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1196_jpg.rf.e6cc4cc6394431910647ec0cc738d867.txt",
+      "line": 8,
+      "class": "Car",
+      "split": "val",
+      "area_640x360": 67.2173,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1444_jpg.rf.7589b9473b644591ac2ad6a15bb374cf.txt",
+      "line": 5,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 86.9111,
+      "short_side_640x360": 3.9377
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1536_jpg.rf.87c12b6047693c7d9f2fbc980464cdc1.txt",
+      "line": 6,
+      "class": "Pedestrian",
+      "split": "train",
+      "area_640x360": 68.3432,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/1989_jpg.rf.65f87036f509ecbb3e488005322c4728.txt",
+      "line": 5,
+      "class": "Pedestrian",
+      "split": "train",
+      "area_640x360": 75.0952,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/3104_jpg.rf.ee0f5babc18aa98ef0a4782a3ed26a9e.txt",
+      "line": 8,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 59.3448,
+      "short_side_640x360": 4.5
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/ez/3191_jpg.rf.4b0ebd4ab300df657048ae98141af0cb.txt",
+      "line": 3,
+      "class": "Motorcyclist",
+      "split": "val",
+      "area_640x360": 89.7144,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0079_jpg.rf.8fc56e6e1bd6a29f83ab41c1d5559b28.txt",
+      "line": 6,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 105.7502,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0345_jpg.rf.e81b69fceb0173f7f9503de4bed59bdc.txt",
+      "line": 10,
+      "class": "Motorcyclist",
+      "split": "train",
+      "area_640x360": 101.8165,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0356_jpg.rf.9fc8c329fce2ebe67df931b02b6ceb94.txt",
+      "line": 7,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 45.004,
+      "short_side_640x360": 7.0003
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0381_jpg.rf.4b0f7aa261a944f490d8c3a9766ec894.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 65.2491,
+      "short_side_640x360": 5.0623
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0407_jpg.rf.fa1dd4323c2a5dac08d9b0f5d094a1a3.txt",
+      "line": 9,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 82.1275,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/0409_jpg.rf.ee3de76c6374c632e1156560bd0bdf0f.txt",
+      "line": 13,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 80.9978,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/1513_jpg.rf.5398882a623dd829b54c9bf4e6f44689.txt",
+      "line": 5,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 82.3992,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2229_jpg.rf.69b948017f212c644b9045db4eeb7057.txt",
+      "line": 6,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 157.5041,
+      "short_side_640x360": 7.3127
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2241_jpg.rf.4799a1e902fb13f5eb9b5a5eb16f6482.txt",
+      "line": 24,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 112.2229,
+      "short_side_640x360": 7.3127
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2241_jpg.rf.4799a1e902fb13f5eb9b5a5eb16f6482.txt",
+      "line": 25,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 96.7496,
+      "short_side_640x360": 5.0627
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2331_jpg.rf.f57bedbb5f05ba7b1c82a94eb1d5c8b8.txt",
+      "line": 9,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 235.1142,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2523_jpg.rf.09af286aee5a6fff6249a5d6ce6bdf7b.txt",
+      "line": 20,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 84.6543,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2692_jpg.rf.cbd542456a409921b81d0cb7c700a37f.txt",
+      "line": 11,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 196.3042,
+      "short_side_640x360": 4.5
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2697_jpg.rf.2c57dc3ed7dd9da4539dbee8fd274ec3.txt",
+      "line": 9,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 57.3755,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/2861_jpg.rf.7c38ae7685bdbe516d48a4fe197697e6.txt",
+      "line": 21,
+      "class": "Car",
+      "split": "val",
+      "area_640x360": 160.3084,
+      "short_side_640x360": 6.7496
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/3135_jpg.rf.e640d17f8e04dda40468f6079495454e.txt",
+      "line": 8,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 100.9644,
+      "short_side_640x360": 6.1873
+    },
+    {
+      "label": "datasets/pov_hard_ez/labels/hard/3156_jpg.rf.b48df1d233c072608fd5f04bdb208c7d.txt",
+      "line": 9,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 97.0289,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/0420_jpg.rf.ee9118c8017a5781c0e217ea12c2a53e.txt",
+      "line": 3,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 153.5611,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/1164_jpg.rf.b23435ec3c518d1a0235337f20506911.txt",
+      "line": 2,
+      "class": "Car",
+      "split": "train",
+      "area_640x360": 77.062,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/1164_jpg.rf.b23435ec3c518d1a0235337f20506911.txt",
+      "line": 11,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 73.1232,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/1164_jpg.rf.b23435ec3c518d1a0235337f20506911.txt",
+      "line": 13,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 52.0327,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/1178_jpg.rf.1663cd0d5c2c2d93c97fff6987cf3ce0.txt",
+      "line": 10,
+      "class": "Car",
+      "split": "train",
+      "area_640x360": 66.6577,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/1205_jpg.rf.fd0c9bf38f3e23a8afe9d4a84ced6130.txt",
+      "line": 11,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 84.9337,
+      "short_side_640x360": 6.9997
+    },
+    {
+      "label": "datasets/pov_med/labels/1391_jpg.rf.6a1644962a3f8ae16ddc82d1f1bc78ab.txt",
+      "line": 7,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 80.4332,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/1770_jpg.rf.64ffa40647e136f6e38477fee386dd53.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 50.6232,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/1811_jpg.rf.f6da7286586a3b0aba9886f8faa36b06.txt",
+      "line": 3,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 70.8775,
+      "short_side_640x360": 5.0627
+    },
+    {
+      "label": "datasets/pov_med/labels/1874_jpg.rf.536e92ee638e58e0e53eda696887f6ea.txt",
+      "line": 10,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 67.5,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/2090_jpg.rf.709a9a2041769067cce01374febc37d0.txt",
+      "line": 19,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 68.6228,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/2090_jpg.rf.709a9a2041769067cce01374febc37d0.txt",
+      "line": 24,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 73.9684,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/2101_jpg.rf.d5ed7fe98b07543c003c9df72f4969c2.txt",
+      "line": 19,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 81.5618,
+      "short_side_640x360": 6.1873
+    },
+    {
+      "label": "datasets/pov_med/labels/2101_jpg.rf.d5ed7fe98b07543c003c9df72f4969c2.txt",
+      "line": 24,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 73.9689,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/2118_jpg.rf.9fdd5674723c968ae409e45640448017.txt",
+      "line": 14,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 51.7541,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/2118_jpg.rf.9fdd5674723c968ae409e45640448017.txt",
+      "line": 18,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 87.4678,
+      "short_side_640x360": 6.1877
+    },
+    {
+      "label": "datasets/pov_med/labels/2118_jpg.rf.9fdd5674723c968ae409e45640448017.txt",
+      "line": 23,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 79.0323,
+      "short_side_640x360": 5.625
+    },
+    {
+      "label": "datasets/pov_med/labels/2157_jpg.rf.413803a9645c891f3a687d91936edbf7.txt",
+      "line": 20,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 111.379,
+      "short_side_640x360": 5.0627
+    },
+    {
+      "label": "datasets/pov_med/labels/2157_jpg.rf.413803a9645c891f3a687d91936edbf7.txt",
+      "line": 21,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 86.0611,
+      "short_side_640x360": 5.0623
+    },
+    {
+      "label": "datasets/pov_med/labels/2157_jpg.rf.413803a9645c891f3a687d91936edbf7.txt",
+      "line": 22,
+      "class": "Traffic light",
+      "split": "train",
+      "area_640x360": 80.9939,
+      "short_side_640x360": 5.0623
+    },
+    {
+      "label": "datasets/pov_med/labels/2373_jpg.rf.383a168fe09c79140a7ba2af38fee5dc.txt",
+      "line": 17,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 58.4978,
+      "short_side_640x360": 6.75
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 12,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.6268,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 13,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 59.6268,
+      "short_side_640x360": 7.875
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 14,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.2486,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/2401_jpg.rf.5ac1fdb27f06de854378304e90f6e661.txt",
+      "line": 15,
+      "class": "Sign",
+      "split": "val",
+      "area_640x360": 56.2486,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/2533_jpg.rf.2d83b3cf58db66dc246913a9c76c30bd.txt",
+      "line": 15,
+      "class": "Car",
+      "split": "train",
+      "area_640x360": 78.4714,
+      "short_side_640x360": 7.8754
+    },
+    {
+      "label": "datasets/pov_med/labels/2562_jpg.rf.d70716986a2e13eb36a8ea3c601925f3.txt",
+      "line": 10,
+      "class": "Car",
+      "split": "train",
+      "area_640x360": 121.5009,
+      "short_side_640x360": 7.3123
+    },
+    {
+      "label": "datasets/pov_med/labels/2638_jpg.rf.23f628483c781e6226a8a3f6d76a1307.txt",
+      "line": 16,
+      "class": "Sign",
+      "split": "train",
+      "area_640x360": 59.625,
+      "short_side_640x360": 7.875
+    }
+  ],
+  "labels_diff_from_main": []
+}
