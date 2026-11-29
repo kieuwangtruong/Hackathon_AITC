@@ -2,6 +2,16 @@
 
 Kiểm tra snapshot `b924659` trên `origin/main`, gồm cả hai bộ đã được merge. **150 ảnh / 150 tệp nhãn / 1.774 instance vượt kiểm tra định dạng YOLO-seg dùng cho YOLO26n-seg. Chưa đủ căn cứ xác nhận toàn bộ nhãn đạt guideline hoặc sẵn sàng nộp.** Lượt này không sửa polygon hay tự nâng trạng thái QA.
 
+## Cập nhật lượt 10:52 ngày 29/11
+
+`main` vẫn ở `b924659`; không có thay đổi nhãn được merge. Nhánh huấn luyện đã lên `da66df3`, nhưng từ snapshot `6c312db` chỉ thay đổi `colab/rounds.json` và `docs/datasets_log.md`, không sửa nhãn, split hay mã chuyển đổi. Vì vậy các phát hiện về 125 ảnh nháp, 55 cặp mask chồng, các ngưỡng sau resize và validation thiếu lớp vẫn chưa được giải quyết trong mã được kiểm tra.
+
+Nhật ký nhánh ghi điểm public mới: v3 **47,00**, v4 **52,75**, v5 **52,23**, v6 **51,70**, v7 **53,04**, v8 **51,74**, v9 **53,33** (cao nhất được ghi). Cấu hình v10/v11 đã được thêm nhưng chưa có điểm tương ứng trong nhật ký. Đây là số liệu từ repo, chưa xác minh bằng kết quả nộp hoặc tự chấm checkpoint. Project local vẫn không có `best.pt`, `model.onnx` hay `run_report.json` để tái hiện.
+
+Cần đối chiếu cấu hình thực chạy: nhật ký mô tả **v6/v8 không dùng nhãn Sign giả**, nhưng cấu hình hai vòng này trong `rounds.json` vẫn truyền `--sign-model {PREV_BEST}`; `build_round.py` gọi bước thêm nhãn khi tham số này có giá trị. Vì vậy chưa thể dùng mô tả đó để kết luận tác động của việc bỏ pseudo-label. Giữ lại manifest, zip dữ liệu, hash nhãn và checkpoint thực tế trước khi so sánh các vòng; chưa tự sửa cấu hình hoặc lịch sử điểm vì chưa biết tham số nào đã được dùng lúc chạy.
+
+Commit bổ sung `6fd9351` của lượt trước đã được push thành công ở lượt này sau lần gián đoạn. Báo cáo vẫn phân biệt đúng định dạng YOLO-seg với đạt QA nội dung; chưa nâng trạng thái duyệt hoặc chứng nhận nhãn COCO đầu ra.
+
 ## Cập nhật lượt 07:43 ngày 28/11
 
 `main` và các tệp nhãn không thay đổi. PR #14 vẫn mở. Đã chạy lại verifier Ultralytics 8.4.214 và kiểm tra notebook trên 150 ảnh gốc: đủ 1.774 segment, không lỗi. Các vấn đề QA bên dưới vẫn còn; không có bằng chứng mới để nâng trạng thái duyệt.
